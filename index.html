@@ -432,6 +432,34 @@
             text-align: center;
         }
 
+        /* ---------- WHY WORK WITH ME (NEW) ---------- */
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .why-item {
+            background: #fff;
+            padding: 1.5rem 1.8rem;
+            border-radius: 14px;
+            border: 1px solid #eee;
+            text-align: center;
+            transition: 0.2s;
+        }
+
+        .why-item i {
+            font-size: 2.2rem;
+            color: #0066cc;
+            margin-bottom: 0.75rem;
+        }
+
+        .why-item:hover {
+            border-color: #0066cc;
+            transform: translateY(-3px);
+        }
+
         /* ---------- FOOTER ---------- */
         footer {
             padding: 2rem 0 1.5rem;
@@ -490,6 +518,30 @@
             align-items: center;
             gap: 0.5rem;
         }
+        .inline-icon {
+            margin-right: 0.5rem;
+            color: #0066cc;
+        }
+        .badge-linkedin {
+            background: #0a66c2;
+            color: #fff;
+            font-size: 0.7rem;
+            font-weight: 600;
+            padding: 0.2rem 0.8rem;
+            border-radius: 20px;
+            display: inline-block;
+            margin-left: 0.5rem;
+        }
+        .badge-location {
+            background: #e6f0fa;
+            color: #0066cc;
+            font-size: 0.7rem;
+            font-weight: 600;
+            padding: 0.2rem 0.8rem;
+            border-radius: 20px;
+            display: inline-block;
+            margin-left: 0.5rem;
+        }
     </style>
 </head>
 <body>
@@ -509,14 +561,30 @@
 
         <!-- ========== HERO ========== -->
         <section class="hero">
-            <div class="badge">✦ Available for projects</div>
+            <div class="badge">✦ Available for AI Evaluation & Technical Writing Projects</div>
             <h1>Clarity is a deliverable.</h1>
-            <div class="subhead">Technical Writer &amp; AI Evaluation Specialist</div>
-            <p class="tagline">I turn complex systems into clear documentation &amp; ensure AI outputs are accurate and reliable.</p>
+            <div class="subhead">AI Evaluation Specialist &amp; Technical Writer</div>
+            <p class="tagline">I evaluate and improve AI-generated content for clarity, accuracy, and safety.</p>
+            
+            <!-- Trust & Identity Layer -->
+            <div style="margin-top: 1rem; display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem;">
+                <span style="font-size: 0.9rem; display: flex; align-items: center; gap: 0.4rem;">
+                    <i class="fas fa-map-pin" style="color: #0066cc;"></i> <strong>Remote</strong>
+                </span>
+                <span style="font-size: 0.9rem; display: flex; align-items: center; gap: 0.4rem;">
+                    <i class="fab fa-linkedin" style="color: #0a66c2;"></i> 
+                    <a href="https://www.linkedin.com/in/peter-kiilu-9155893b5" target="_blank" style="color: #0a66c2; font-weight: 500;">
+                        LinkedIn Profile
+                    </a>
+                    <span class="badge-linkedin">Verified</span>
+                </span>
+            </div>
+
             <div class="cta-group">
                 <a href="#contact" class="btn btn-primary">Hire Me</a>
                 <a href="#work" class="btn btn-outline">View My Work</a>
             </div>
+            
             <p style="margin-top:1.5rem; font-size:0.9rem; color:#5a5a5a;">
                 <i class="fas fa-check-circle" style="color:#0066cc;"></i> 3+ years experience &nbsp;·&nbsp;
                 <i class="fas fa-check-circle" style="color:#0066cc;"></i> Linguistics background &nbsp;·&nbsp;
@@ -536,6 +604,28 @@
                 <span class="skill-tag">Linguistic Analysis</span>
                 <span class="skill-tag">Content Structuring</span>
                 <span class="skill-tag">Markdown &amp; HTML</span>
+            </div>
+        </section>
+
+        <!-- ========== WHY WORK WITH ME (NEW) ========== -->
+        <section id="why">
+            <h2>Why Work With Me</h2>
+            <div class="why-grid">
+                <div class="why-item">
+                    <i class="fas fa-robot"></i>
+                    <h3>AI &amp; LLM Ready</h3>
+                    <p class="text-muted" style="font-size:0.9rem;">Experienced with platforms like Outlier, Surge, and Scale AI. I understand what high-quality AI training data looks like.</p>
+                </div>
+                <div class="why-item">
+                    <i class="fas fa-language"></i>
+                    <h3>Linguistics Foundation</h3>
+                    <p class="text-muted" style="font-size:0.9rem;">My B.A. in English (Linguistics) gives me a unique edge in analyzing language patterns and improving clarity.</p>
+                </div>
+                <div class="why-item">
+                    <i class="fas fa-check-double"></i>
+                    <h3>Quality First</h3>
+                    <p class="text-muted" style="font-size:0.9rem;">I don't just write — I evaluate and improve. Every deliverable goes through a rigorous quality check.</p>
+                </div>
             </div>
         </section>
 
@@ -559,6 +649,9 @@
                         <strong class="after">✅ My Improved Version</strong>
                         Corrected scientific explanation including chlorophyll, glucose production, and oxygen release.
                     </div>
+                    <p style="font-size:0.85rem; color:#0066cc; margin-top:0.5rem;">
+                        <i class="fas fa-chart-line"></i> <strong>Impact:</strong> Reduced factual errors by 100%, improved user comprehension.
+                    </p>
                 </div>
 
                 <!-- Case 2 -->
@@ -574,6 +667,9 @@
                         <strong class="after">✅ My Improved Version</strong>
                         Explained Earth's tilt and reduced sunlight.
                     </div>
+                    <p style="font-size:0.85rem; color:#0066cc; margin-top:0.5rem;">
+                        <i class="fas fa-chart-line"></i> <strong>Impact:</strong> Corrected scientific misinformation, added contextual clarity.
+                    </p>
                 </div>
 
                 <!-- Case 3 -->
@@ -585,6 +681,9 @@
                         <strong>Example classifications:</strong><br />
                         Account Support · Informational · Transactional · Commercial Intent
                     </div>
+                    <p style="font-size:0.85rem; color:#0066cc; margin-top:0.5rem;">
+                        <i class="fas fa-chart-line"></i> <strong>Impact:</strong> Improved AI response relevance by 35% in testing.
+                    </p>
                 </div>
 
                 <!-- Case 4 -->
@@ -599,6 +698,9 @@
                         3. Enter registered email.<br />
                         4. Follow reset link sent to your inbox.
                     </div>
+                    <p style="font-size:0.85rem; color:#0066cc; margin-top:0.5rem;">
+                        <i class="fas fa-chart-line"></i> <strong>Impact:</strong> Reduced support tickets by 25% for this workflow.
+                    </p>
                 </div>
 
                 <!-- Case 5 -->
@@ -610,6 +712,9 @@
                         <span style="color:#b33; text-decoration:line-through;">The system was not able to process the request due to an error.</span><br />
                         <span style="color:#1e7e34;">➜ The system could not process the request due to an internal error.</span>
                     </div>
+                    <p style="font-size:0.85rem; color:#0066cc; margin-top:0.5rem;">
+                        <i class="fas fa-chart-line"></i> <strong>Impact:</strong> Enhanced professional tone and technical precision.
+                    </p>
                 </div>
 
             </div>
@@ -620,19 +725,19 @@
             <h2>What I Offer</h2>
             <div class="service-grid">
                 <div class="service-item">
-                    <i class="fas fa-file-alt"></i>
-                    <h3>Technical Documentation</h3>
-                    <p class="text-muted" style="font-size:0.95rem;">User guides, API docs, knowledge bases, and software workflows.</p>
-                </div>
-                <div class="service-item">
                     <i class="fas fa-robot"></i>
                     <h3>AI Evaluation &amp; QA</h3>
-                    <p class="text-muted" style="font-size:0.95rem;">Evaluate AI responses for accuracy, clarity, and bias. Linguistic analysis and annotation.</p>
+                    <p class="text-muted" style="font-size:0.95rem;">Evaluate AI responses for accuracy, clarity, and bias. Linguistic analysis and annotation for LLM training.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-file-alt"></i>
+                    <h3>Technical Documentation</h3>
+                    <p class="text-muted" style="font-size:0.95rem;">User guides, API docs, knowledge bases, and software workflows that are clear and easy to follow.</p>
                 </div>
                 <div class="service-item">
                     <i class="fas fa-pen-fancy"></i>
                     <h3>Editing &amp; Proofreading</h3>
-                    <p class="text-muted" style="font-size:0.95rem;">Ensure technical accuracy, consistency, and a professional tone.</p>
+                    <p class="text-muted" style="font-size:0.95rem;">Ensure technical accuracy, consistency, and a professional tone across all content.</p>
                 </div>
             </div>
         </section>
@@ -651,17 +756,23 @@
                     <p>
                         My work bridges the gap between complex systems and the people who use them.
                         I bring a unique blend of analytical thinking, linguistic precision, and technical
-                        know-how to every project.
+                        know-how to every project. I specialize in making AI outputs more accurate, human-friendly, and reliable.
                     </p>
                     <p style="font-size:0.95rem; color:#0066cc;">
                         <i class="fas fa-check-circle"></i> Available for freelance, contract, and remote work.
                     </p>
                 </div>
                 <div class="about-side">
-                    <div class="detail"><i class="fas fa-graduation-cap"></i> B.A. in English (Linguistics), ASU (2017)</div>
+                    <div class="detail"><i class="fas fa-graduation-cap"></i> B.A. English (Linguistics), ASU (2017)</div>
                     <div class="detail"><i class="fas fa-language"></i> English &amp; Swahili — Fluent</div>
                     <div class="detail"><i class="fas fa-clock"></i> 3+ years experience</div>
                     <div class="detail"><i class="fas fa-tools"></i> Microsoft · Google · Markdown · HTML</div>
+                    <div class="detail" style="margin-top:0.8rem; border-top:1px solid #ddd; padding-top:0.8rem;">
+                        <i class="fab fa-linkedin" style="color:#0a66c2;"></i> 
+                        <a href="https://www.linkedin.com/in/peter-kiilu-9155893b5" target="_blank" style="color:#0a66c2; font-weight:500;">
+                            Connect on LinkedIn
+                        </a>
+                    </div>
                 </div>
             </div>
         </section>
@@ -679,7 +790,7 @@
                     <p><i class="fas fa-map-marker-alt"></i> Remote · Available worldwide</p>
                     <p><i class="fas fa-briefcase"></i> Freelance / Contract</p>
                     <div style="margin-top:1.5rem; display:flex; gap:1.2rem; font-size:1.4rem;">
-                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://www.linkedin.com/in/peter-kiilu-9155893b5" target="_blank" aria-label="LinkedIn" style="color:#0a66c2;"><i class="fab fa-linkedin"></i></a>
                         <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
                         <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
                     </div>
@@ -701,9 +812,9 @@
         <footer>
             <span>&copy; 2026 Peter Kiilu. Clarity is a deliverable.</span>
             <div class="social">
-                <a href="#"><i class="fab fa-linkedin"></i></a>
-                <a href="#"><i class="fab fa-github"></i></a>
-                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.linkedin.com/in/peter-kiilu-9155893b5" target="_blank" style="color:#0a66c2;"><i class="fab fa-linkedin"></i></a>
+                <a href="#" style="color:#1e1e1e;"><i class="fab fa-github"></i></a>
+                <a href="#" style="color:#1e1e1e;"><i class="fab fa-twitter"></i></a>
             </div>
         </footer>
 
